@@ -26,7 +26,7 @@
 # --- ONNX export (SafeTensors -> ONNX, via torch.onnx.export) ---
 torch==2.13.0
 torchvision==0.28.0        # torchvision 0.28.0 requires torch==2.13.0 exactly
-transformers==5.14.1
+transformers==5.25.0
 onnx==1.22.0
 onnxruntime==1.27.0
 onnxscript==0.7.0          # required by the torch.onnx.export dynamo backend
